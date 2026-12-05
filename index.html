@@ -6,97 +6,199 @@
 <meta name="description" content="TechPlusAgro, Niamey (Niger) : élaboration de projets, plans d’affaires, suivi-évaluation, études et cartographie, notamment dans le domaine agricole.">
 <meta property="og:title" content="TechPlusAgro – Projets, plans d’affaires, suivi-évaluation et cartographie">
 <meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="logo.png">
 <title>TechPlusAgro – Projets, plans d’affaires, suivi-évaluation et cartographie</title>
 <style>
-:root{--bg:#fbfaf5;--surface:#fff;--text:#1d2a1f;--muted:#5a6a5d;--green:#2e7d32;--green-d:#1b5e20;--accent:#e0a526;--line:#e2e6dc;--on-green:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a14;--surface:#1b261d;--text:#e9efe8;--muted:#a3b1a5;--green:#6fbf73;--green-d:#8fd593;--accent:#f0b93a;--line:#2b3a2e;--on-green:#10200f}}
-:root[data-theme="dark"]{--bg:#121a14;--surface:#1b261d;--text:#e9efe8;--muted:#a3b1a5;--green:#6fbf73;--green-d:#8fd593;--accent:#f0b93a;--line:#2b3a2e;--on-green:#10200f}
-html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+:root{--bg:#f6f8f2;--surface:#fff;--text:#1d2a1f;--muted:#5a6a5d;--green:#2f8a32;--green-d:#175c25;--tint:#e6f1df;--accent:#f0a830;--orange:#d25a00;--line:#dfe5d8;--on-green:#fff;--shadow:0 6px 24px rgba(27,94,32,.08);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101811;--surface:#1a251c;--text:#e9efe8;--muted:#a3b1a5;--green:#7bc24a;--green-d:#8fd593;--tint:#22342a;--accent:#f0a830;--orange:#f0a830;--line:#2b3a2e;--on-green:#10200f;--shadow:none}}
+:root[data-theme="dark"]{--bg:#101811;--surface:#1a251c;--text:#e9efe8;--muted:#a3b1a5;--green:#7bc24a;--green-d:#8fd593;--tint:#22342a;--accent:#f0a830;--orange:#f0a830;--line:#2b3a2e;--on-green:#10200f;--shadow:none}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
-nav{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
-.logo{font-weight:800;font-size:1.2rem;text-decoration:none;color:var(--green-d)}
-.logo span{color:var(--accent)}
-nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:.95rem}
-nav ul a{text-decoration:none;color:var(--muted)}
-nav ul a:hover{color:var(--green)}
-.hero{padding:72px 0 56px;background:linear-gradient(160deg,var(--green-d),var(--green));color:var(--on-green)}
-.hero h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:0 0 16px;max-width:18ch}
-.hero p{max-width:56ch;font-size:1.1rem;opacity:.95;margin:0 0 28px}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--accent);color:#1d2a1f}
-.btn.ghost{background:transparent;border:2px solid currentColor;color:inherit;margin-left:8px}
-section{padding:56px 0}
-h2{font-size:1.7rem;margin:0 0 8px;color:var(--green-d)}
-.sub{color:var(--muted);margin:0 0 28px;max-width:60ch}
-.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
-.card .ic{font-size:1.8rem}
-.card h3{margin:10px 0 6px;font-size:1.1rem}
-.card p{margin:0;color:var(--muted);font-size:.97rem}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo img{display:block;height:46px;width:auto;background:#fff;border-radius:8px;padding:2px 6px}
+nav ul{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
+nav ul a{display:block;padding:8px 12px;border-radius:999px;text-decoration:none;color:var(--muted);font-size:.95rem;font-weight:500}
+nav ul a:hover{background:var(--tint);color:var(--green-d)}
+nav ul a.cta{background:var(--green);color:var(--on-green)}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px;font-size:1.4rem;color:var(--text);cursor:pointer}
+.hero{position:relative;overflow:hidden;color:var(--on-green);background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.14),transparent 40%),radial-gradient(circle at 8% 100%,rgba(240,168,48,.28),transparent 45%),linear-gradient(150deg,#134e22,#2f8a32 62%,#6a9f1c)}
+:root[data-theme="dark"] .hero{color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero{color:#fff}}
+.hero .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:center;padding-top:64px;padding-bottom:64px}
+.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.16);padding:6px 14px;border-radius:999px;font-size:.88rem;margin-bottom:18px}
+.hero h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;margin:0 0 16px}
+.hero p{max-width:54ch;font-size:1.1rem;opacity:.95;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--accent);color:#1d2a1f;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.8);color:#fff}
+.btn.wa{background:#25d366;color:#0b3d1c}
+.logo-card{border-bottom:6px solid var(--accent);background:#fff;border-radius:22px;padding:22px;box-shadow:0 12px 36px rgba(0,0,0,.25);text-align:center}
+.logo-card img{max-width:100%;height:auto;display:block;margin:0 auto}
+.stats{margin-top:-28px;position:relative;z-index:2}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.35rem;color:var(--green-d)}
+.stat span{color:var(--muted);font-size:.9rem}
+section{padding:64px 0}
+.eyebrow{color:var(--orange);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem}
+h2{font-size:clamp(1.6rem,3.5vw,2.1rem);margin:6px 0 10px;color:var(--green-d)}
+.sub{color:var(--muted);margin:0 0 30px;max-width:62ch}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--green)}
+.ic{width:52px;height:52px;border-radius:14px;background:var(--tint);color:var(--green);display:grid;place-items:center;font-size:1.6rem;margin-bottom:14px}
+.card h3{margin:0 0 6px;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.96rem}
 .alt{background:var(--surface);border-block:1px solid var(--line)}
-.legal{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.legal div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
-.legal small{display:block;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-size:.72rem}
-.legal b{word-break:break-word}
-.contact a.big{display:block;font-size:1.15rem;font-weight:700;color:var(--green-d);text-decoration:none;margin:6px 0;word-break:break-word}
-footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;text-align:center}
-@media (max-width:640px){nav ul{display:none}.btn.ghost{margin:10px 0 0}}
+.steps{counter-reset:s;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.step{position:relative;padding:22px 20px 20px;border-left:3px solid var(--green);background:var(--bg);border-radius:0 14px 14px 0}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--green);color:var(--on-green);font-weight:800;margin-bottom:10px}
+.step h3{margin:0 0 4px;font-size:1.05rem}
+.step p{margin:0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;background:var(--tint);color:var(--green-d);font-size:.74rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.ref{display:flex;gap:16px;align-items:flex-start}.ref .ic{margin:0}.ref small{display:block;margin-top:10px;color:var(--muted);font-size:.9rem}.ref small b{color:var(--text)}
+.legal{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.legal div{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+.legal .ic{margin:0;width:44px;height:44px;font-size:1.3rem}
+.legal small{display:block;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-size:.7rem}
+.legal b{word-break:break-word;font-size:.97rem}
+.contact a.big{display:block;font-size:1.1rem;font-weight:700;color:var(--green-d);text-decoration:none;margin:4px 0;word-break:break-word}
+.contact a.big:hover{text-decoration:underline}
+.banner{margin-top:26px;background:linear-gradient(150deg,#134e22,#2f8a32 70%,#6a9f1c);color:#fff;border-radius:18px;padding:28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.banner h3{margin:0 0 4px;font-size:1.3rem}.banner p{margin:0;opacity:.92}
+footer img{display:block;margin:0 auto 12px;height:56px;width:auto;background:#fff;border-radius:10px;padding:4px 8px}
+footer{padding:32px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;text-align:center}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:760px){
+.hero .wrap{grid-template-columns:1fr;padding-top:40px}.logo-card{max-width:260px}
+.stats .wrap{grid-template-columns:1fr}
+.menu{display:block}
+nav ul{display:none;position:absolute;left:0;right:0;top:64px;flex-direction:column;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 20px 16px}
+nav ul.open{display:flex}
+}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+<symbol id="trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="map" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></symbol>
+<symbol id="sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 14c0-3 2-5 6-5 0 3-2 5-6 5z"/></symbol>
+<symbol id="laptop" viewBox="0 0 24 24"><path d="M5 6h14v10H5zM2 20h20"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="build" viewBox="0 0 24 24"><path d="M4 21V5l8-2 8 2v16M9 9h2M13 9h2M9 13h2M13 13h2M10 21v-4h4v4"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</defs></svg>
+
 <header><div class="wrap"><nav>
-<a class="logo" href="#accueil">Tech<span>Plus</span>Agro</a>
-<ul><li><a href="#services">Services</a></li><li><a href="#apropos">À propos</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="logo" href="#accueil" aria-label="TechPlusAgro – accueil"><img src="logo.png" alt="TechPlusAgro" width="85" height="46"></a>
+<button class="menu" id="mb" aria-label="Menu"><svg class="i"><use href="#menu"/></svg></button>
+<ul id="nl"><li><a href="#services">Services</a></li><li><a href="#references">Références</a></li><li><a href="#demarche">Démarche</a></li><li><a href="#apropos">À propos</a></li><li><a class="cta" href="#contact">Contact</a></li></ul>
 </nav></div></header>
 
 <main>
 <div class="hero" id="accueil"><div class="wrap">
+<div>
+<span class="badge"><svg class="i"><use href="#pin"/></svg>Niamey, Niger · Depuis 2020</span>
 <h1>Des projets bien conçus, des résultats mesurables</h1>
 <p>TechPlusAgro vous accompagne dans l’élaboration de projets, de plans d’affaires, le suivi-évaluation et la cartographie.</p>
-<a class="btn" href="#contact">Nous contacter</a><a class="btn ghost" href="#services">Nos services</a>
+<div class="btns"><a class="btn" href="#contact">Nous contacter <svg class="i"><use href="#arrow"/></svg></a><a class="btn ghost" href="#services">Nos services</a></div>
+</div>
+<div class="logo-card"><img src="logo.png" alt="Logo TechPlusAgro" width="248" height="134"></div>
+</div></div>
+
+<div class="stats"><div class="wrap">
+<div class="stat"><b>4 domaines</b><span>d’expertise</span></div>
+<div class="stat"><b>Depuis 2020</b><span>entreprise immatriculée</span></div>
+<div class="stat"><b>Niamey</b><span>Niger</span></div>
 </div></div>
 
 <section id="services"><div class="wrap">
+<span class="eyebrow">Ce que nous faisons</span>
 <h2>Nos services</h2>
-<p class="sub">Quatre domaines d’expertise pour structurer, piloter et valoriser vos initiatives.</p>
+<p class="sub">Des expertises complémentaires pour structurer, piloter et valoriser vos initiatives.</p>
 <div class="grid">
-<div class="card"><div class="ic">📑</div><h3>Élaboration de projets</h3><p>Conception et rédaction de projets et notes conceptuelles prêts à être soumis aux partenaires et bailleurs.</p></div>
-<div class="card"><div class="ic">📈</div><h3>Plans d’affaires</h3><p>Élaboration de plans d’affaires solides pour structurer, financer et développer votre activité.</p></div>
-<div class="card"><div class="ic">🎯</div><h3>Suivi-évaluation</h3><p>Dispositifs de suivi, collecte de données et évaluations pour mesurer les effets de vos actions.</p></div>
-<div class="card"><div class="ic">🗺️</div><h3>Cartographie</h3><p>Production de cartes et analyses spatiales pour appuyer la planification et la prise de décision.</p></div>
-<div class="card"><div class="ic">🌾</div><h3>Études et conseil agricole</h3><p>Études et prestations de services dans le domaine agricole, du diagnostic à l’évaluation des résultats.</p></div>
-<div class="card"><div class="ic">💻</div><h3>Matériels informatiques</h3><p>Vente de matériels et consommables informatiques, et commerce général.</p></div>
+<div class="card rv"><div class="ic"><svg class="i"><use href="#doc"/></svg></div><h3>Élaboration de projets</h3><p>Conception et rédaction de projets et notes conceptuelles prêts à être soumis aux partenaires et bailleurs.</p></div>
+<div class="card rv"><div class="ic"><svg class="i"><use href="#trend"/></svg></div><h3>Plans d’affaires</h3><p>Plans d’affaires solides pour structurer, financer et développer votre activité.</p></div>
+<div class="card rv"><div class="ic"><svg class="i"><use href="#target"/></svg></div><h3>Suivi-évaluation</h3><p>Dispositifs de suivi, collecte de données et évaluations pour mesurer les effets de vos actions.</p></div>
+<div class="card rv"><div class="ic"><svg class="i"><use href="#map"/></svg></div><h3>Cartographie</h3><p>Cartes et analyses spatiales pour appuyer la planification et la prise de décision.</p></div>
+<div class="card rv"><div class="ic"><svg class="i"><use href="#sprout"/></svg></div><h3>Études et conseil agricole</h3><p>Études et prestations de services dans le domaine agricole, du diagnostic à l’évaluation des résultats.</p></div>
+<div class="card rv"><div class="ic"><svg class="i"><use href="#laptop"/></svg></div><h3>Matériels informatiques</h3><p>Vente de matériels et consommables informatiques, et commerce général.</p></div>
+</div></div></section>
+
+<section class="alt" id="references"><div class="wrap">
+<span class="eyebrow">Nos références</span>
+<h2>Études réalisées</h2>
+<p class="sub">Quelques missions menées par TechPlusAgro.</p>
+<div class="grid">
+<div class="card ref rv"><div class="ic"><svg class="i"><use href="#target"/></svg></div><div><span class="tag">Étude réalisée</span><h3>Conception d’un système de suivi-évaluation à temps réel</h3><small><b>Commanditaire :</b> Centre National de coordination du mécanisme d’Alerte Précoce et de réponses aux risques sécuritaires (CNAP)</small></div></div>
+<div class="card ref rv"><div class="ic"><svg class="i"><use href="#sprout"/></svg></div><div><span class="tag">Étude réalisée</span><h3>Pérennisation de la production communautaire et privée de semences et du dispositif local d’approvisionnement en semences de qualité</h3><small><b>Commanditaire :</b> Programme de Résilience du Système Alimentaire en Afrique de l’Ouest (PRSA)</small></div></div>
+</div></div></section>
+
+<section id="demarche"><div class="wrap">
+<span class="eyebrow">Notre approche</span>
+<h2>Une démarche en 4 étapes</h2>
+<p class="sub">Du besoin au résultat, une méthode claire et orientée vers l’action.</p>
+<div class="steps">
+<div class="step rv"><h3>Comprendre</h3><p>Écoute de vos objectifs, du contexte et des contraintes.</p></div>
+<div class="step rv"><h3>Concevoir</h3><p>Définition de la stratégie, des activités et du budget.</p></div>
+<div class="step rv"><h3>Produire</h3><p>Rédaction des documents, analyses et cartes attendus.</p></div>
+<div class="step rv"><h3>Suivre et évaluer</h3><p>Mesure des résultats et ajustements pour renforcer l’impact.</p></div>
 </div></div></section>
 
 <section class="alt" id="apropos"><div class="wrap">
+<span class="eyebrow">Qui sommes-nous</span>
 <h2>À propos</h2>
 <p class="sub">TechPlusAgro est une entreprise individuelle basée à Niamey, quartier Bobiel, immatriculée en septembre 2020. Elle intervient dans le conseil, les études, le suivi-évaluation et la cartographie, notamment dans le domaine agricole.</p>
 <div class="legal">
-<div><small>N° RCCM</small><b>NE-NIM-01-2020-A10-14581</b></div>
-<div><small>NIF</small><b>67887/P</b></div>
-<div><small>Forme juridique</small><b>Entreprise individuelle</b></div>
-<div><small>Immatriculation</small><b>23 septembre 2020</b></div>
-<div><small>Siège</small><b>Bobiel, Niamey (Niger)</b></div>
+<div class="rv"><span class="ic"><svg class="i"><use href="#shield"/></svg></span><span><small>N° RCCM</small><b>NE-NIM-01-2020-A10-14581</b></span></div>
+<div class="rv"><span class="ic"><svg class="i"><use href="#shield"/></svg></span><span><small>NIF</small><b>67887/P</b></span></div>
+<div class="rv"><span class="ic"><svg class="i"><use href="#build"/></svg></span><span><small>Forme juridique</small><b>Entreprise individuelle</b></span></div>
+<div class="rv"><span class="ic"><svg class="i"><use href="#cal"/></svg></span><span><small>Immatriculation</small><b>23 septembre 2020</b></span></div>
+<div class="rv"><span class="ic"><svg class="i"><use href="#pin"/></svg></span><span><small>Siège</small><b>Bobiel, Niamey (Niger)</b></span></div>
 </div></div></section>
 
 <section class="contact" id="contact"><div class="wrap">
+<span class="eyebrow">Parlons-en</span>
 <h2>Contact</h2>
-<p class="sub">Parlez-nous de votre projet.</p>
+<p class="sub">Parlez-nous de votre projet : nous vous répondons rapidement.</p>
 <div class="grid">
-<div class="card"><div class="ic">📞</div><h3>Téléphone</h3>
-<a class="big" href="tel:+22796499936">96 49 99 36</a>
-<a class="big" href="tel:+22790108979">90 10 89 79</a></div>
-<div class="card"><div class="ic">✉️</div><h3>Courriel</h3>
+<div class="card"><div class="ic"><svg class="i"><use href="#phone"/></svg></div><h3>Téléphone</h3>
+<a class="big" href="tel:+22796499936">96 49 99 36</a><a class="big" href="tel:+22790108979">90 10 89 79</a></div>
+<div class="card"><div class="ic"><svg class="i"><use href="#mail"/></svg></div><h3>Courriel</h3>
 <a class="big" href="mailto:techplusagro@gmail.com">techplusagro@gmail.com</a></div>
-<div class="card"><div class="ic">📍</div><h3>Adresse</h3><p>Quartier Bobiel, Niamey (Niger)</p></div>
-</div></div></section>
+<div class="card"><div class="ic"><svg class="i"><use href="#pin"/></svg></div><h3>Adresse</h3><p>Quartier Bobiel, Niamey (Niger)</p></div>
+</div>
+<div class="banner"><div><h3>Un projet, un plan d’affaires, une étude ?</h3><p>Écrivez-nous ou appelez-nous, nous vous accompagnons.</p></div>
+<div class="btns"><a class="btn wa" href="https://wa.me/22796499936" target="_blank" rel="noopener"><svg class="i"><use href="#chat"/></svg>WhatsApp</a><a class="btn" href="mailto:techplusagro@gmail.com"><svg class="i"><use href="#mail"/></svg>Envoyer un courriel</a></div></div>
+</div></section>
 </main>
 
-<footer><div class="wrap">© <span id="y">2026</span> TechPlusAgro · RCCM NE-NIM-01-2020-A10-14581 · NIF 67887/P</div></footer>
-<script>try{document.getElementById("y").textContent=new Date().getFullYear()}catch(e){}</script>
+<footer><div class="wrap"><img src="logo.png" alt="TechPlusAgro" width="104" height="56">© <span id="y">2026</span> TechPlusAgro · RCCM NE-NIM-01-2020-A10-14581 · NIF 67887/P</div></footer>
+<script>
+try{
+document.getElementById("y").textContent=new Date().getFullYear();
+var nl=document.getElementById("nl");
+document.getElementById("mb").onclick=function(){nl.classList.toggle("open")};
+nl.onclick=function(e){if(e.target.tagName==="A")nl.classList.remove("open")};
+var els=document.querySelectorAll(".rv");
+if("IntersectionObserver" in window){var o=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");o.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){o.observe(e)})}else{els.forEach(function(e){e.classList.add("on")})}
+}catch(e){document.querySelectorAll(".rv").forEach(function(e){e.classList.add("on")})}
+</script>
 </body>
 </html>
